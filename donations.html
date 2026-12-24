@@ -1,126 +1,231 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Donations — Icebreakers Foundation</title>
-  <meta name="description" content="Support the Icebreakers Foundation."/>
-  <link rel="canonical" href="https://www.icebreakerswater.com/icebreakers-foundation/donations"/>
-  <meta property="og:title" content="Donations — Icebreakers Foundation"/>
-  <meta property="og:description" content="Support the Icebreakers Foundation."/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://www.icebreakerswater.com/icebreakers-foundation/donations"/>
-  <meta name="twitter:card" content="summary_large_image"/>
-  <style>
-    /* Minimal, modern water-themed design */
-    :root{
-      --bg:#0b1220; --panel:#0f1a2b; --ink:#e9f3ff; --muted:#a7c4e0;
-      --brand:#11b9c8; --brand-2:#0e7ea6; --ring:#58d5e5;
-      --max:1100px; --radius:16px;
-    }
-    *{box-sizing:border-box}
-    html:focus-within{scroll-behavior:smooth}
-    @media (prefers-reduced-motion: reduce){
-      html:focus-within{scroll-behavior:auto}
-    }
-    body{
-      margin:0; font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-      color:var(--ink); background: radial-gradient(1200px 600px at 10% -10%, #113156 0%, transparent 60%),
-                         radial-gradient(1000px 500px at 90% -20%, #0b2a3d 0%, transparent 60%),
-                         var(--bg);
-      line-height:1.6;
-    }
-    .container{max-width:var(--max); margin-inline:auto; padding:clamp(16px,2vw,28px)}
-    header{
-      position:sticky; top:0; backdrop-filter:saturate(140%) blur(8px);
-      background:color-mix(in oklab, var(--bg) 82%, transparent);
-      border-bottom:1px solid color-mix(in oklab, var(--brand) 25%, transparent);
-      z-index:10;
-    }
-    nav{display:flex; align-items:center; gap:16px; justify-content:space-between}
-    .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit}
-    .brand img{height:40px; width:auto; border-radius:8px}
-    .navlinks{display:flex; gap:16px}
-    .navlinks a{color:var(--ink); text-decoration:none; opacity:.9}
-    .navlinks a:hover,.navlinks a[aria-current="page"]{opacity:1; text-decoration:underline; text-underline-offset:4px}
-    .menu-btn{display:none; background:transparent; border:1px solid var(--brand); color:var(--ink); padding:8px 12px; border-radius:8px}
-    .btn{display:inline-block; padding:12px 18px; border-radius:999px; border:1px solid transparent; color:#001018; background:var(--brand); font-weight:600}
-    section{padding-block:64px}
-    .footer{padding:28px 0; border-top:1px solid color-mix(in oklab, var(--brand) 25%, transparent); color:var(--muted)}
-    .ribbon{background:linear-gradient(90deg, var(--brand), var(--brand-2)); color:#001018; text-align:center; padding:8px 12px}
-    .skip{position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden}
-    .skip:focus{left:12px; top:12px; width:auto; height:auto; background:#fff; color:#000; padding:8px; border-radius:8px}
-    .iframe-container{
-      width:100%;
-      height:100vh;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-    }
-    .responsive-iframe{
-      width:100%;
-      height:90vh;
-      border:none;
-    }
-    @media (max-width:720px){
-      nav{position:relative}
-      .menu-btn{display:block}
-      .navlinks{display:none; position:absolute; top:100%; right:0; flex-direction:column; background:var(--panel); width:100%; padding:12px 16px; border-radius:0 0 var(--radius) var(--radius)}
-      .navlinks.open{display:flex}
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ways to give | Icebreakers Foundation</title>
+  <meta name="description" content="Donate to the Icebreakers Foundation, or give computers, cameras, supplies and other equipment our programs need.">
+  <link rel="canonical" href="https://icebreakersfoundation.org/donations.html">
+  <meta property="og:title" content="Ways to give | Icebreakers Foundation">
+  <meta property="og:description" content="Donate to the Icebreakers Foundation, or give computers, cameras, supplies and other equipment our programs need.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://icebreakersfoundation.org/donations.html">
+  <meta property="og:image" content="https://icebreakersfoundation.org/assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f2f8fb">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="assets/site.js" defer></script>
 </head>
-<body>
+<body class="page">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="ribbon" role="status">We’re empowering communities through refreshing change.</div>
-  <header>
-    <div class="container">
-      <nav aria-label="Primary">
-        <a class="brand" href="index.html">
-          <img src="IBFLogo.png" alt="Icebreakers Foundation logo">
-          <strong>Icebreakers Foundation</strong>
-        </a>
-        <button class="menu-btn" id="navToggle" aria-controls="navlinks" aria-expanded="false">Menu</button>
-        <div class="navlinks" id="navlinks">
-          <a href="mission.html">Mission</a>
-          <a href="media.html">Media</a>
-          <a href="donations.html" aria-current="page">Donations</a>
-          <a href="index.html#involved">Get Involved</a>
-          <a href="index.html#contact">Contact</a>
-        </div>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="assets/logo.webp" width="640" height="157" alt="Icebreakers Foundation home"></a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="donations.html" aria-current="page">Ways to give</a></li>
+          <li><a href="index.html#involved">Get involved</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </nav>
+      <a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Donate</a>
+      <button class="menu" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
     </div>
   </header>
 
   <main id="main">
-    <section class="container">
-      <h1>Donations</h1>
-      <p><a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Donate</a></p>
+    <section class="surface">
+      <div class="wrap">
+        <div class="copy">
+          <h1>Ways to give</h1>
+          <p class="lead">Give money, or give something our programs can put to use.</p>
+        </div>
+      </div>
+      <svg class="berg berg-top" viewBox="148 40 1172 848" aria-hidden="true" focusable="false"><path class="face" pathLength="1" d="M155 885L408 470L375 712Z" fill="#fff"/><path class="face" pathLength="1" d="M408 470L530 493L670 650L613 748L375 712Z" fill="#e6f4fa"/><path class="face" pathLength="1" d="M155 885L375 712L613 748L682 885Z" fill="#c9e5f1"/><path class="face" pathLength="1" d="M735 65L530 493L670 650L902 672L763 125Z" fill="#fff"/><path class="face" pathLength="1" d="M763 125L902 672L953 532L958 363L883 370Z" fill="#b5dcec"/><path class="face" pathLength="1" d="M670 650L902 672L770 885L682 885L613 748Z" fill="#d9eef6"/><path class="face" pathLength="1" d="M902 672L770 885L1120 885Z" fill="#b5dcec"/><path class="face" pathLength="1" d="M902 672L953 532L1213 815L1120 885Z" fill="#9fd0e4"/><path class="face" pathLength="1" d="M953 532L958 363L1213 815Z" fill="#d9eef6"/><path class="face" pathLength="1" d="M1213 815L1312 885L1120 885Z" fill="#c9e5f1"/></svg>
     </section>
-    <section class="container">
-      <h2>List of Donation Items</h2>
-      <p>This is a list of items we are looking to be donated to the foundation</p>
-      <div class="iframe-container">
-        <iframe class="responsive-iframe" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTaa9uRs8-qo2frhCEdobJ-3k8PAngLM03zyRe88g8uLdxpzZgEM4LcgTPxjbQsZLWRVfeGRphBOrbe/pubhtml?gid=1067771838&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
+
+    <section class="deep section">
+      <div class="wrap give">
+        <div>
+          <h2>Give money</h2>
+          <p>Your donation funds our programs and outreach. You can give securely through PayPal.</p>
+          <a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Donate with PayPal</a>
+        </div>
+        <div>
+          <h2>Give equipment</h2>
+          <p>Have something from the list below? Email us and we’ll work out the details.</p>
+          <a class="btn" href="mailto:foundation@icebreakersfoundation.org?subject=Equipment%20donation">Email about an item</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="needs">
+      <div class="wrap">
+        <h2>What we need</h2>
+        <p class="lead" style="margin-top:16px">These are the items we’re looking to have donated to the Foundation.</p>
+        <!-- Saved copy of the Google Sheet. site.js replaces it when the sheet changes. -->
+        <div class="needs" data-sheet="https://docs.google.com/spreadsheets/d/e/2PACX-1vTaa9uRs8-qo2frhCEdobJ-3k8PAngLM03zyRe88g8uLdxpzZgEM4LcgTPxjbQsZLWRVfeGRphBOrbe/pub?gid=1067771838&amp;single=true&amp;output=csv">
+          <section class="need">
+            <h3>Computers &amp; Accessories</h3>
+            <ul>
+              <li>Laptops (MacBooks, Windows laptops, or Chromebooks)</li>
+              <li>Tablets &amp; iPads</li>
+              <li>Desktop computers (with monitors, keyboards, and mice)</li>
+              <li>Server/Workstation Towers</li>
+              <li>External hard drives or SSDs (for backups and storage)</li>
+              <li>USB flash drives (for students to save their work)</li>
+              <li>Laptop bags and protective cases</li>
+              <li>Docking stations for laptops</li>
+              <li>Webcams for virtual learning sessions</li>
+              <li>Video Switchers</li>
+              <li>Broadcast equiptment</li>
+            </ul>
+          </section>
+          <section class="need">
+            <h3>Software &amp; Licenses</h3>
+            <ul>
+              <li>Video editing software (DaVinci Resolve, Final Cut Pro)</li>
+            </ul>
+          </section>
+          <section class="need">
+            <h3>Networking &amp; Connectivity</h3>
+            <ul>
+              <li>Wi-Fi routers and extenders</li>
+              <li>Ethernet cables</li>
+              <li>Mobile hotspots (for internet access in remote areas)</li>
+              <li>Network switches (for wired setups)</li>
+            </ul>
+          </section>
+          <section class="need">
+            <h3>Furniture &amp; Accessories</h3>
+            <ul>
+              <li>Computer desks and chairs</li>
+              <li>Charging stations and power strips</li>
+              <li>Projection Screens</li>
+              <li>Gaff Tape</li>
+              <li>Working Projectors with Lenses</li>
+              <li>Signal Convertors (SDI to HDMI, etc)</li>
+              <li>Electircal Tape</li>
+              <li>Photography equipment</li>
+              <li>SD Cards</li>
+              <li>SD Card Readers</li>
+              <li>Lighting/ Stands etc. (suchas Stage Lighting - Lekos)</li>
+              <li>Laptops</li>
+              <li>Video adaptors, USB, USB-C, HDMI, Eternet adaptors for devices</li>
+              <li>PC</li>
+              <li>Desks</li>
+              <li>Cameras, Video, digital photography</li>
+              <li>Lights</li>
+              <li>Audio equipment</li>
+              <li>Speakers</li>
+              <li>Mixers</li>
+              <li>Microphones</li>
+              <li>Cables HDMI Fiber</li>
+              <li>Cables, XLR, HDMI, SDI, Cat5 or greater suchas (Cat6)</li>
+              <li>Monitors (TVs)</li>
+              <li>Music equipment</li>
+            </ul>
+          </section>
+          <section class="need">
+            <h3>Office &amp; Administrative Supplies</h3>
+            <ul>
+              <li>Lamination Machine &amp; Sheets<small>To protect important documents and ID badges.</small></li>
+              <li>Printer &amp; Ink Cartridges<small>For printing schedules, assignments, and promotional materials.</small></li>
+              <li>Copy Paper (Letter &amp; Legal Size)<small>Essential for all printed documents.</small></li>
+              <li>Binders &amp; Sheet Protectors<small>For organizing lesson plans and student materials.</small></li>
+              <li>Staplers, Paper Clips &amp; Binder Clips<small>Basic office supply needs.</small></li>
+              <li>Whiteboards &amp; Markers<small>Useful for lesson planning and visual learning.</small></li>
+              <li>Post-it Notes &amp; Index Cards<small>Helpful for quick reminders and notes.</small></li>
+              <li>Filing Cabinets or Storage Bins<small>For organizing student records and camp materials.</small></li>
+              <li>Envelopes &amp; Stamps<small>For mailing thank-you letters, sponsorship requests, or official documents.</small></li>
+            </ul>
+          </section>
+          <section class="need">
+            <h3>Technology &amp; Multimedia Equipment</h3>
+            <ul>
+              <li>Laptops or Desktop Computers<small>For editing, production work, and training.</small></li>
+              <li>Tablets or iPads<small>For mobile learning and creative applications.</small></li>
+              <li>External Hard Drives or Cloud Storage Subscriptions<small>For storing large media files.</small></li>
+              <li>USB Flash Drives<small>For students to save and transfer projects.</small></li>
+              <li>HD Projector &amp; Screen<small>For presentations and video reviews.</small></li>
+              <li>Wireless Microphones &amp; Audio Mixers<small>Essential for training in audio production.</small></li>
+              <li>Ring Lights &amp; Softbox Lighting<small>To improve video quality.</small></li>
+              <li>Tripods &amp; Camera Stabilizers<small>For filming and production.</small></li>
+              <li>Editing Software Licenses (Adobe Premiere, Final Cut Pro, or DaVinci Resolve)<small>Essential for video production training.</small></li>
+            </ul>
+          </section>
+          <section class="need">
+            <h3>Workshop &amp; Training Materials</h3>
+            <ul>
+              <li>Workbooks &amp; Notebooks<small>For students to take notes and track progress.</small></li>
+              <li>Pens, Pencils, and Highlighters<small>Basic stationery supplies.</small></li>
+              <li>T-shirts or Name Tags<small>For easy identification and branding.</small></li>
+              <li>Lesson Plan Printing &amp; Curriculum Guides<small>To provide structured training materials.</small></li>
+              <li>Headphones &amp; Audio Interfaces<small>For audio recording and editing.</small></li>
+              <li>Green Screens &amp; Backdrops<small>For professional video projects.</small></li>
+              <li>Props &amp; Set Design Materials<small>For creative storytelling and skits.</small></li>
+            </ul>
+          </section>
+          <section class="need">
+            <h3>Event &amp; Logistics Support</h3>
+            <ul>
+              <li>Folding Tables &amp; Chairs<small>For workshops and training sessions.</small></li>
+              <li>Pop-up Tents &amp; Banners<small>For outdoor events and branding.</small></li>
+              <li>Refreshments &amp; Snacks<small>To keep students energized.</small></li>
+              <li>First Aid Kits<small>For safety measures.</small></li>
+              <li>Transportation Support (Gas Cards, Van Rentals, or Bus Passes)<small>For student travel assistance.</small></li>
+            </ul>
+          </section>
+          <section class="need">
+            <h3>Marketing &amp; Outreach</h3>
+            <ul>
+              <li>Flyers, Brochures &amp; Posters<small>For promoting the camp.</small></li>
+              <li>Social Media Advertising Credits<small>To boost outreach.</small></li>
+              <li>Branded Merchandise (Hats, T-shirts, Stickers, etc.)<small>For student engagement and sponsor appreciation.</small></li>
+            </ul>
+          </section>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <small>© <span id="y"></span> Icebreakers Foundation. A 501(c)(3) nonprofit organization. All rights reserved.</small>
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <svg class="mark" viewBox="140 50 1190 845" aria-hidden="true" focusable="false"><path class="face" pathLength="1" d="M155 885L408 470L375 712Z"/><path class="face" pathLength="1" d="M408 470L530 493L670 650L613 748L375 712Z"/><path class="face" pathLength="1" d="M155 885L375 712L613 748L682 885Z"/><path class="face" pathLength="1" d="M735 65L530 493L670 650L902 672L763 125Z"/><path class="face" pathLength="1" d="M763 125L902 672L953 532L958 363L883 370Z"/><path class="face" pathLength="1" d="M670 650L902 672L770 885L682 885L613 748Z"/><path class="face" pathLength="1" d="M902 672L770 885L1120 885Z"/><path class="face" pathLength="1" d="M902 672L953 532L1213 815L1120 885Z"/><path class="face" pathLength="1" d="M953 532L958 363L1213 815Z"/><path class="face" pathLength="1" d="M1213 815L1312 885L1120 885Z"/></svg>
+          <p>Empowering communities through refreshing change.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <address>
+            5036 N 54th Ave STE 7<br>Glendale, AZ 85301<br>
+            <a class="mail" href="mailto:foundation@icebreakersfoundation.org">foundation@<wbr>icebreakersfoundation.org</a>
+          </address>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="https://www.facebook.com/icebreakersfoundation">Facebook</a></li>
+            <li><a href="https://www.instagram.com/icebreakersfoundation/">Instagram</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Icebreakers family</h2>
+          <ul>
+            <li><a href="https://www.icebreakerswater.com">Icebreakers Water</a></li>
+            <li><a href="https://www.instagram.com/icebreakerswater">Icebreakers Water on Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">© <span data-year>2026</span> Icebreakers Foundation. A 501(c)(3) nonprofit organization. All rights reserved.</p>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-    const navToggle = document.getElementById('navToggle');
-    const navlinks = document.getElementById('navlinks');
-    navToggle.addEventListener('click', () => {
-      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
-      navToggle.setAttribute('aria-expanded', String(!expanded));
-      navlinks.classList.toggle('open');
-    });
-  </script>
 </body>
 </html>
