@@ -1,174 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Icebreakers Foundation — Empowering Communities</title>
-  <meta name="description" content="Icebreakers Foundation empowers communities through refreshing change. Learn about our mission, programs, and how to get involved."/>
-  <link rel="canonical" href="https://www.icebreakerswater.com/icebreakers-foundation"/>
-  <meta property="og:title" content="Icebreakers Foundation — Empowering Communities"/>
-  <meta property="og:description" content="Our 501(c)(3) nonprofit drives youth programs, relief efforts, and community partnerships in Arizona and beyond."/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://www.icebreakerswater.com/icebreakers-foundation"/>
-  <meta name="twitter:card" content="summary_large_image"/>
-  <style>
-    /* Minimal, modern water-themed design */
-    :root{
-      --bg:#0b1220; --panel:#0f1a2b; --ink:#e9f3ff; --muted:#a7c4e0;
-      --brand:#11b9c8; --brand-2:#0e7ea6; --ring: #58d5e5;
-      --max: 1100px; --radius: 16px;
-    }
-    *{box-sizing:border-box}
-    html:focus-within{scroll-behavior:smooth}
-    @media (prefers-reduced-motion: reduce){
-      html:focus-within{scroll-behavior:auto}
-    }
-    body{
-      margin:0; font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-      color:var(--ink); background: radial-gradient(1200px 600px at 10% -10%, #113156 0%, transparent 60%),
-                         radial-gradient(1000px 500px at 90% -20%, #0b2a3d 0%, transparent 60%),
-                         var(--bg);
-      line-height:1.6;
-    }
-    .container{max-width:var(--max); margin-inline:auto; padding: clamp(16px, 2vw, 28px)}
-    header{
-      position:sticky; top:0; backdrop-filter:saturate(140%) blur(8px);
-      background:color-mix(in oklab, var(--bg) 82%, transparent);
-      border-bottom:1px solid color-mix(in oklab, var(--brand) 25%, transparent);
-      z-index:10;
-    }
-    nav{display:flex; align-items:center; gap:16px; justify-content:space-between}
-    .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit}
-    .brand img{height:40px; width:auto; border-radius:8px}
-    .navlinks{display:flex; gap:16px}
-    .navlinks a{color:var(--ink); text-decoration:none; opacity:.9}
-    .navlinks a:hover,.navlinks a[aria-current="page"]{opacity:1; text-decoration:underline; text-underline-offset:4px}
-    a{color:var(--brand)}
-    .menu-btn{display:none; background:transparent; border:1px solid var(--brand); color:var(--ink); padding:8px 12px; border-radius:8px}
-    .hero{display:grid; align-items:center; min-height:70vh; padding-block:48px}
-    .hero h1{font-size: clamp(28px, 5vw, 56px); line-height:1.1; margin:0 0 12px}
-    .hero p{max-width:60ch; color:var(--muted); margin:0 0 20px}
-    .buttons{display:flex; gap:12px; flex-wrap:wrap}
-    .btn{display:inline-block; padding:12px 18px; border-radius:999px; border:1px solid transparent; color:#001018; background:var(--brand); font-weight:600}
-    .btn.secondary{background:transparent; color:var(--ink); border-color:var(--brand)}
-    section{padding-block:64px}
-    .grid{display:grid; gap:18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))}
-    .card{background:linear-gradient(180deg, color-mix(in oklab, var(--panel) 92%, transparent), #0a1424);
-      border:1px solid color-mix(in oklab, var(--brand) 10%, transparent); border-radius:var(--radius); padding:18px}
-    .eyebrow{letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; color:var(--ring)}
-    h2{font-size: clamp(22px, 3vw, 34px); margin:0 0 8px}
-    .footer{padding:28px 0; border-top:1px solid color-mix(in oklab, var(--brand) 25%, transparent); color:var(--muted)}
-    .ribbon{background:linear-gradient(90deg, var(--brand), var(--brand-2)); color:#001018; text-align:center; padding:8px 12px}
-    .skip{position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden}
-    .skip:focus{left:12px; top:12px; width:auto; height:auto; background:#fff; color:#000; padding:8px; border-radius:8px}
-    @media (max-width:720px){
-      nav{position:relative}
-      .menu-btn{display:block}
-      .navlinks{display:none; position:absolute; top:100%; right:0; flex-direction:column; background:var(--panel); width:100%; padding:12px 16px; border-radius:0 0 var(--radius) var(--radius)}
-      .navlinks.open{display:flex}
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Icebreakers Foundation | Empowering communities in Arizona</title>
+  <meta name="description" content="A 501(c)(3) nonprofit in Glendale, Arizona, running youth media camps, food relief and community partnerships.">
+  <link rel="canonical" href="https://icebreakersfoundation.org/">
+  <meta property="og:title" content="Icebreakers Foundation | Empowering communities in Arizona">
+  <meta property="og:description" content="A 501(c)(3) nonprofit in Glendale, Arizona, running youth media camps, food relief and community partnerships.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://icebreakersfoundation.org/">
+  <meta property="og:image" content="https://icebreakersfoundation.org/assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f2f8fb">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="assets/site.js" defer></script>
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="ribbon" role="status">We’re empowering communities through refreshing change.</div>
-  <header>
-    <div class="container">
-      <nav aria-label="Primary">
-        <a class="brand" href="#home">
-          <img src="IBFLogo.png" alt="Icebreakers Foundation logo">
-          <strong>Icebreakers Foundation</strong>
-        </a>
-        <button class="menu-btn" id="navToggle" aria-controls="navlinks" aria-expanded="false">Menu</button>
-        <div class="navlinks" id="navlinks">
-          <a href="mission.html">Mission</a>
-          <a href="media.html">Media</a>
-          <a href="donations.html">Donations</a>
-          <a href="#involved">Get Involved</a>
-          <a href="#contact">Contact</a>
-        </div>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="assets/logo.webp" width="640" height="157" alt="Icebreakers Foundation home"></a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="donations.html">Ways to give</a></li>
+          <li><a href="#involved">Get involved</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </nav>
+      <a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Donate</a>
+      <button class="menu" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
     </div>
   </header>
 
   <main id="main">
-    <section id="home" class="hero container">
-      <div>
-        <h1>Empowering Communities Through Refreshing Change</h1>
-        <p><!-- TODO: Paste the Foundation’s one-sentence summary from the page above. --></p>
-        <div class="buttons">
-          <a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Donate</a>
-          <a class="btn secondary" href="#mission">Learn More</a>
+    <section class="surface">
+      <div class="wrap">
+        <div class="copy">
+          <h1>Empowering communities through refreshing change</h1>
+          <p class="lead">Icebreakers Foundation is a nonprofit in Glendale, Arizona. We teach young people media skills, support food relief, and help people train for work.</p>
+          <div class="btns">
+            <a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Donate</a>
+            <a class="btn btn-line" href="#programs">See what we do</a>
+          </div>
+        </div>
+      </div>
+      <svg class="berg berg-top" viewBox="148 40 1172 848" aria-hidden="true" focusable="false"><path class="face" pathLength="1" d="M155 885L408 470L375 712Z" fill="#fff"/><path class="face" pathLength="1" d="M408 470L530 493L670 650L613 748L375 712Z" fill="#e6f4fa"/><path class="face" pathLength="1" d="M155 885L375 712L613 748L682 885Z" fill="#c9e5f1"/><path class="face" pathLength="1" d="M735 65L530 493L670 650L902 672L763 125Z" fill="#fff"/><path class="face" pathLength="1" d="M763 125L902 672L953 532L958 363L883 370Z" fill="#b5dcec"/><path class="face" pathLength="1" d="M670 650L902 672L770 885L682 885L613 748Z" fill="#d9eef6"/><path class="face" pathLength="1" d="M902 672L770 885L1120 885Z" fill="#b5dcec"/><path class="face" pathLength="1" d="M902 672L953 532L1213 815L1120 885Z" fill="#9fd0e4"/><path class="face" pathLength="1" d="M953 532L958 363L1213 815Z" fill="#d9eef6"/><path class="face" pathLength="1" d="M1213 815L1312 885L1120 885Z" fill="#c9e5f1"/></svg>
+    </section>
+
+    <section class="deep section" id="programs">
+      <svg class="berg berg-below" viewBox="148 885 1172 1130" overflow="visible" aria-hidden="true" focusable="false"><path class="face" d="M155 885L682 885L440 1120L92 1090Z" fill="#fff" fill-opacity="0.2"/><path class="face" d="M682 885L1120 885L1080 1080L760 1200L440 1120Z" fill="#fff" fill-opacity="0.13"/><path class="face" d="M1120 885L1312 885L1420 1130L1080 1080Z" fill="#fff" fill-opacity="0.08"/><path class="face" d="M92 1090L440 1120L520 1500L150 1420Z" fill="#fff" fill-opacity="0.14"/><path class="face" d="M440 1120L760 1200L900 1520L520 1500Z" fill="#fff" fill-opacity="0.09"/><path class="face" d="M760 1200L1080 1080L1420 1130L1270 1480L900 1520Z" fill="#fff" fill-opacity="0.05"/><path class="face" d="M150 1420L520 1500L430 1760Z" fill="#fff" fill-opacity="0.09"/><path class="face" d="M520 1500L900 1520L960 1800L690 2010L430 1760Z" fill="#fff" fill-opacity="0.06"/><path class="face" d="M900 1520L1270 1480L960 1800Z" fill="#fff" fill-opacity="0.03"/></svg>
+      <div class="wrap">
+        <div class="programs">
+          <h2>What we do</h2>
+          <p class="lead">Most of an iceberg sits below the waterline. This is the part of Icebreakers you don’t see on the bottle.</p>
+          <ul>
+            <li>
+              <h3>Youth media summer camps</h3>
+              <p>Students learn video, audio and editing by making things with real equipment.</p>
+            </li>
+            <li>
+              <h3>Food relief and community support</h3>
+              <p>We provide food aid and human services in the communities we serve.</p>
+            </li>
+            <li>
+              <h3>Community partnerships</h3>
+              <p>We work with organizations such as CityServe and Catholic Charities to reach more people.</p>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="mission" class="container">
-      <p class="eyebrow">Our Mission</p>
-      <h2>Refreshing Lives, Building Community</h2>
-      <p><!-- TODO: Paste Mission paragraph 1 from the Foundation page. --></p>
-      <p><!-- TODO: Paste Mission paragraph 2 or key objectives from the Foundation page. --></p>
-    </section>
-
-    <section id="programs" class="container">
-      <p class="eyebrow">Programs & Initiatives</p>
-      <h2>What We Do</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Youth Media Summer Camps</h3>
-          <p><!-- TODO: Add 1–2 sentence description. --></p>
-        </article>
-        <article class="card">
-          <h3>Food Relief & Community Support</h3>
-          <p><!-- TODO: Add 1–2 sentence description. --></p>
-        </article>
-        <article class="card">
-          <h3>Community Partnerships</h3>
-          <p><!-- TODO: Add 1–2 sentence description (e.g., local orgs, service programs). --></p>
-        </article>
-        <!-- Add more cards as needed -->
+    <section class="section">
+      <div class="wrap proof">
+        <figure class="photo">
+          <img src="assets/camp-graduates.webp" width="450" height="600" loading="lazy" alt="Six people in black crew shirts posing together in a loading dock">
+          <figcaption>Graduates of our summer camp working alongside industry professionals.</figcaption>
+        </figure>
+        <div>
+          <h2>From summer camp to a working crew</h2>
+          <p class="lead">Camp graduates have gone on to work alongside industry professionals. Local news has covered the Foundation too.</p>
+          <div class="press">
+            <a href="media.html"><img src="assets/video-arizonas-family.webp" width="960" height="524" loading="lazy" alt="">Watch us on Arizona’s Family</a>
+            <a href="media.html"><img src="assets/video-fox-10.webp" width="960" height="524" loading="lazy" alt="">Watch us on FOX 10</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="involved" class="container">
-      <p class="eyebrow">Get Involved</p>
-      <h2>Be Part of the Change</h2>
-      <ul>
-        <li><strong>Donate:</strong> Fuel programs and outreach. <a href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Give now</a>.</li>
-        <li><strong>Volunteer:</strong> Join events and initiatives. <!-- TODO: Add volunteer contact or form link. --></li>
-        <li><strong>Partner:</strong> Organizations and sponsors welcome. <!-- TODO: Add partner email or form. --></li>
-      </ul>
-      <p><a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Donate</a></p>
-    </section>
-
-    <section id="contact" class="container">
-      <p class="eyebrow">Contact</p>
-      <p>Icebreakers Foundation<br>5036 N 54th Ave STE 7<br>Glendale, AZ 85301</p>
-      <p>Email: <a href="mailto:foundation@icebreakersfoundation.org">foundation@icebreakersfoundation.org</a></p>
-      <p>Location: Arizona</p>
-      <p>
-        <a href="https://www.facebook.com/icebreakersfoundation" aria-label="Facebook Icebreakers Foundation">Facebook</a> ·
-        <a href="https://www.instagram.com/icebreakersfoundation/" aria-label="Instagram Icebreakers Foundation">Instagram</a> ·
-        <a href="https://www.instagram.com/icebreakerswater" aria-label="Instagram Icebreakers Water">Icebreakers Water</a>
-      </p>
+    <section class="section" id="involved" style="padding-top:0">
+      <div class="wrap">
+        <h2>Be part of the change</h2>
+        <ul class="rows">
+          <li><h3>Donate</h3><p>Fund our programs and outreach.</p><a href="https://www.paypal.com/donate/?hosted_button_id=X3SC43MKL4A92">Give with PayPal</a></li>
+          <li><h3>Give equipment</h3><p>Our programs need laptops, cameras, microphones and supplies.</p><a href="donations.html#needs">See what we need</a></li>
+          <li><h3>Volunteer</h3><p>Join us at events and help run our programs.</p><a href="mailto:foundation@icebreakersfoundation.org?subject=Volunteering">Email about volunteering</a></li>
+          <li><h3>Partner</h3><p>Organizations and sponsors are welcome.</p><a href="mailto:foundation@icebreakersfoundation.org?subject=Partnership">Email about partnering</a></li>
+        </ul>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <small>© <span id="y"></span> Icebreakers Foundation. A 501(c)(3) nonprofit organization. All rights reserved.</small>
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <svg class="mark" viewBox="140 50 1190 845" aria-hidden="true" focusable="false"><path class="face" pathLength="1" d="M155 885L408 470L375 712Z"/><path class="face" pathLength="1" d="M408 470L530 493L670 650L613 748L375 712Z"/><path class="face" pathLength="1" d="M155 885L375 712L613 748L682 885Z"/><path class="face" pathLength="1" d="M735 65L530 493L670 650L902 672L763 125Z"/><path class="face" pathLength="1" d="M763 125L902 672L953 532L958 363L883 370Z"/><path class="face" pathLength="1" d="M670 650L902 672L770 885L682 885L613 748Z"/><path class="face" pathLength="1" d="M902 672L770 885L1120 885Z"/><path class="face" pathLength="1" d="M902 672L953 532L1213 815L1120 885Z"/><path class="face" pathLength="1" d="M953 532L958 363L1213 815Z"/><path class="face" pathLength="1" d="M1213 815L1312 885L1120 885Z"/></svg>
+          <p>Empowering communities through refreshing change.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <address>
+            5036 N 54th Ave STE 7<br>Glendale, AZ 85301<br>
+            <a class="mail" href="mailto:foundation@icebreakersfoundation.org">foundation@<wbr>icebreakersfoundation.org</a>
+          </address>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="https://www.facebook.com/icebreakersfoundation">Facebook</a></li>
+            <li><a href="https://www.instagram.com/icebreakersfoundation/">Instagram</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Icebreakers family</h2>
+          <ul>
+            <li><a href="https://www.icebreakerswater.com">Icebreakers Water</a></li>
+            <li><a href="https://www.instagram.com/icebreakerswater">Icebreakers Water on Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">© <span data-year>2026</span> Icebreakers Foundation. A 501(c)(3) nonprofit organization. All rights reserved.</p>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-    const navToggle = document.getElementById('navToggle');
-    const navlinks = document.getElementById('navlinks');
-    navToggle.addEventListener('click', () => {
-      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
-      navToggle.setAttribute('aria-expanded', String(!expanded));
-      navlinks.classList.toggle('open');
-    });
-  </script>
 </body>
 </html>
